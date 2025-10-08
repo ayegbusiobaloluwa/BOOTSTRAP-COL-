@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>New Prospective Student</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #e9f2f5;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .register-card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      margin-top: 60px;
+    }
+
+    .left-panel {
+      background-color: #27ae60;
+      color: #fff;
+      padding: 50px 40px;
+    }
+
+    .left-panel h2 {
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .left-panel p {
+      font-size: 17px;
+      line-height: 1.5;
+      opacity: 0.95;
+    }
+
+    .form-panel {
+      padding: 40px;
+    }
+
+    .form-panel h4 {
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+
+    .form-control {
+      font-size: 14px;
+      border-radius: 6px;
+    }
+
+    label {
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    .btn-apply {
+      background-color: #27ae60;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      padding: 8px 25px;
+      font-weight: 600;
+    }
+
+    .btn-apply:hover {
+      background-color: #219150;
+    }
+
+    @media (max-width: 992px) {
+      .left-panel {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <div class="register-card d-flex flex-lg-row flex-column">
+
+          <!-- Left Green Panel -->
+          <div class="col-lg-5 left-panel">
+            <h1>New Prospective Student</h2>
+                <br>
+            <h2>Create your myNTI Student Account to get started with the new student registration.</h2>
+          </div>
+
+          <!-- Right White Form -->
+          <div class="col-lg-7 form-panel">
+            <h4>Start Application</h4>
+            <form>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label>First Name</label>
+                  <input type="text" class="form-control" placeholder="Type Name">
+                </div>
+                <div class="col-md-6">
+                  <label>Other Name</label>
+                  <input type="text" class="form-control" placeholder="Type Other Name">
+                </div>
+
+                <div class="col-md-6">
+                  <label>Surname</label>
+                  <input type="text" class="form-control" placeholder="Type Name">
+                </div>
+                <div class="col-md-6">
+                  <label>Email Address</label>
+                  <input type="email" class="form-control" placeholder="Type Email">
+                </div>
+
+                <div class="col-md-6">
+                  <label>Mobile Number</label>
+                  <input type="text" class="form-control" placeholder="080 3453 0000">
+                </div>
+                <div class="col-md-6">
+                  <label>Gender</label>
+                  <select class="form-select">
+                    <option selected>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label>Date of Birth</label>
+                  <input type="date" class="form-control">
+                </div>
+                <div class="col-md-6">
+                  <label>Marital Status</label>
+                  <select class="form-select">
+                    <option selected>Select Status</option>
+                    <option>Single</option>
+                    <option>Married</option>
+                    <option>Divorced</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label>Physically Challenged?</label>
+                  <select class="form-select">
+                    <option selected>None</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label>Other Disability</label>
+                  <input type="text" class="form-control" placeholder="None">
+                </div>
+
+                <div class="col-md-6">
+                  <label>Choose Password</label>
+                  <input type="password" class="form-control" placeholder="Type Password">
+                </div>
+                <div class="col-md-6">
+                  <label>Confirm Password</label>
+                  <input type="password" class="form-control" placeholder="Retype Password">
+                </div>
+              </div>
+
+              <div class="mt-4">
+                <button type="submit" class="btn btn-apply">Apply</button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

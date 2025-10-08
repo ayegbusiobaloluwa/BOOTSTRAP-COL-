@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Libertarians - Mockup</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg-black: #0f0f0f;
+      --hero-red: #e3101d;       /* bright red hero */
+      --panel-maroon: #4b0f10;   /* dark maroon panels */
+      --panel-maroon-2: #3d0b0b; /* slightly darker bottom */
+      --accent-red: #c90b0f;     /* thin separator red */
+      --white: #ffffff;
+    }
+
+    body{
+      background: var(--bg-black);
+      font-family: "Lato", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color: #fff;
+    }
+
+    /* top thin bar */
+    .topbar{
+      background: #fff;
+      color: var(--hero-red);
+      padding: 10px 20px;
+      font-weight: 600;
+    }
+    .topbar .brand-left{ font-size: 18px; }
+
+    /* hero */
+    .hero{
+      background: var(--hero-red);
+      padding: 80px 60px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero .hero-title{
+      font-size: 56px;
+      font-weight: 300;
+      margin: 0 0 18px 0;
+      color: #fff;
+      line-height: 1.05;
+    }
+    .hero .hero-sub{
+      max-width: 640px;
+      font-size: 18px;
+      font-weight: 300;
+      opacity: 0.95;
+    }
+    /* right side logo box */
+    .hero-logo{
+      position: absolute;
+      right: 6%;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 200px;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .hero-logo svg{ width: 100%; height: 100%; display: block; }
+
+    /* panels row */
+    .panel-row{
+      display: flex;
+      gap: 0;
+      border-top: 6px solid rgba(0,0,0,0.15);
+    }
+    .panel{
+      flex: 1;
+      background: linear-gradient(180deg, rgba(75,15,16,0.95) 0%, rgba(61,11,11,0.95) 100%);
+      padding: 36px 40px;
+      min-height: 210px;
+      box-sizing: border-box;
+      color: rgba(255,255,255,0.92);
+      position: relative;
+    }
+
+    /* thin vertical separators */
+    .panel + .panel{
+      border-left: 6px solid var(--accent-red);
+    }
+
+    .panel h4{
+      font-size: 20px;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    .panel p{
+      font-size: 14px;
+      opacity: 0.85;
+    }
+
+    /* responsive tweaks */
+    @media (max-width: 992px){
+      .hero{
+        padding: 48px 28px;
+        text-align: center;
+      }
+      .hero-logo{
+        position: relative;
+        transform: none;
+        margin: 24px auto 0;
+        width: 120px;
+        height: 120px;
+      }
+      .hero .hero-title{ font-size: 40px; }
+      .panel-row{ flex-direction: column; }
+      .panel + .panel{ border-left: none; border-top: 6px solid var(--accent-red); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- top white bar -->
+  <div class="topbar">
+    <div class="container d-flex align-items-center">
+      <div class="brand-left">Libertarians &nbsp;&gt; </div>
+    </div>
+  </div>
+
+  <!-- hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-8 col-md-12">
+          <h1 class="hero-title">Down with the state</h1>
+          <p class="hero-sub">Abandon the left vs. right paradigm and adopt new ideals, where consistency and logic reign supreme.</p>
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="hero-logo" aria-hidden="true">
+        <img src="./WhatsApp_Image_2025-10-07_at_09.48.58_953fd638-removebg-preview.png" alt="">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="logo">
+        <g fill="#fff">
+          <path d="M37 145c0 0 31-6 46-38 0 0 22 5 39-12 0 0 8-7 26-9 0 0-6 20-33 33 0 0-12 18-52 26 0 0-19 6-22 0z"/>
+          <path d="M150 50c-6 22-24 40-24 40s10 6 24 6 30-56 30-56-8 2-30 10z" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- panels -->
+  <div class="container-fluid px-0">
+    <div class="panel-row">
+      <div class="panel">
+        <h4>But what about the roads?</h4>
+        <p>You just don't understand economics, like supply and demand. Don't worry kiddo, where there's a demand there will be a supply; we'll all have our roads.</p>
+      </div>
+
+      <div class="panel">
+        <h4>Is taxation theft?</h4>
+        <p>If I came to your house with some heavily armed buddies, demanded that you and your neighbors give me a percentage of your income, in return for some crappy monopolized services that you didn't ask for, would you consider that theft?</p>
+      </div>
+
+      <div class="panel">
+        <h4>So, what you're saying is...?</h4>
+        <p>Libertarians want to live in a world where gay couples can protect their poppy fields with fully automatic weapons. A world where voluntarism and property rights are treated with the highest respect.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS (optional) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
